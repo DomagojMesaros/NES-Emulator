@@ -1,4 +1,4 @@
---parser for 6502 assembly
+--parser for 6502 assembly which I am making
 
 assembler = {}
 
